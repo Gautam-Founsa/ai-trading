@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ai-trading
+  labels:
+    app: ai-trading
+    environment: production
